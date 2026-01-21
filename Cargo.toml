@@ -1,0 +1,9 @@
+[package]
+name = "asn1_encoder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+yasna = "0.5"
+hex = "0.4"
+chrono = "0.4"
